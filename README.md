@@ -48,21 +48,16 @@ Find demos of the functionalities of GeneNMF and more explanations in the follow
 * [Decomposing human PBMC data](https://carmonalab.github.io/GeneNMF.demo/NMF_demo_PBMC.html)
 * [Gene programs in cancer cells](https://carmonalab.github.io/GeneNMF.demo/NMF_demo_cancercells.html)
 
-For the source code, see the [GeneNMF.demo repository](https://github.com/carmonalab/GeneNMF.demo).
+For the source code of the demos, see the [GeneNMF.demo repository](https://github.com/carmonalab/GeneNMF.demo).
 
-## News: version 0.6 is here
+## News
 
-We made some improvements to the algorithm to allow more robust identification of metaprograms, and easier tuning of parameters. Here are the main changes:
-* We updated how meta-programs (MPs) are calculated from individual programs. Instead of extracting gene sets for each program and then calculating a consensus, we keep the full vector of gene weights and calculate cosine similarities between the vectors. Consensus gene weights are then calculated as the average over all programs in a MP. 
-* To impose sparsity in the decomposition, we include a `specificity.weight` parameter, which is used to re-normalize NMF loadings based on how specific a gene is for a given program. 
-* To determine the number of genes to be included in a MP, we calculate the cumulative distribution for the gene weights in a given MP. Only genes that cumulatively explain up to a fraction of the total weight (`weight.explained` parameter) are included in the MP gene set.
-* The definition and default of `min.confidence` has changed. The confidence of a gene in a given MP is calculated as the fraction of programs in which the gene has been determined to be part of the invidual program (using `weight.explained=0.8`).
-* The parameter `nprograms` in the function `getMetaPrograms()` has been renamed to `nMP`, to avoid confusion
-* New defaults: expression matrices are now by default not scaled or centered (the behavior can be altered using the `scale` and `center` parameters)
+See release notes and updates at [NEWS.Rd](https://github.com/carmonalab/GeneNMF/blob/master/inst/NEWS.Rd)
+
 
 ## Citation
 
 If you used GeneNMF in your work, please cite:
 
-**Wounding triggers invasive progression in human basal cell carcinoma**. Laura Yerly, Massimo Andreatta, Josep Garnica, Jeremy Di Domizio, Michel Gilliet, Santiago J Carmona, Francois Kuonen. [bioRxiv 2024 10.1101/2024.05.31.596823](https://doi.org/10.1101/2024.05.31.596823)
+Andreatta, M., Yerly, L., Garnica, J. et al. **Mapping the transcriptional programs of invasion in human basal cell carcinoma.** *Communications Medicine* (2026). https://doi.org/10.1038/s43856-026-02049-9
 

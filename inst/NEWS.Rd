@@ -2,6 +2,13 @@
 \title{News for package \pkg{GeneNMF}}
 \encoding{UTF-8}
 
+\section{Version 1.0.0}{
+  New in this version:
+  \itemize{
+    \item Version 1.0.0 to coincide with peer-reviewed publication of manuscript: Andreatta, M., Yerly, L., Garnica, J. et al. Mapping the transcriptional programs of invasion in human basal cell carcinoma. Commun Med (2026). https://doi.org/10.1038/s43856-026-02049-9
+  }
+}
+
 \section{Version 0.9.99}{
   New in this version:
   \itemize{

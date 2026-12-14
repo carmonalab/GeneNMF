@@ -1,0 +1,24 @@
+bibentry(
+  bibtype = "Article",
+  key     = "andreatta_mapping_2026",
+  title   = "Mapping the transcriptional programs of invasion in human basal cell carcinoma",
+  author  = c(
+    person("Massimo", "Andreatta"),
+    person("Laura", "Yerly"),
+    person("Josep", "Garnica"),
+    person("Mathilde", "Chaffard"),
+    person("Yalda", "Yaghooti"),
+    person("Charlée", "Nardin"),
+    person("Jeremy", "Di Domizio"),
+    person("François", "Aubin"),
+    person("Michel", "Gilliet"),
+    person("Santiago J.", "Carmona"),
+    person("François", "Kuonen")
+  ),
+  journal = "Communications Medicine",
+  year    = "2026",
+  month   = "December",
+  issn    = "2730-664X",
+  doi     = "10.1038/s43856-026-02049-9",
+  url     = "https://doi.org/10.1038/s43856-026-02049-9"
+)

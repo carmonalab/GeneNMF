@@ -1,7 +1,7 @@
 Package: GeneNMF
 Type: Package
 Title: Non-Negative Matrix Factorization for Single-Cell Omics
-Version: 0.9.99
+Version: 1.0.0
 Authors@R: c(
   person('Massimo', 'Andreatta',
     email = 'massimo.andreatta@unige.ch',
